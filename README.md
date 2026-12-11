@@ -1,4 +1,4 @@
-# 🚀 RedisAntiGravity
+# 🚀 Redis
 
 A **Redis-compatible in-memory database server** built from scratch in C++ using raw TCP sockets, multithreading, and the RESP (Redis Serialization Protocol). This project demonstrates core systems programming concepts including concurrent data access, network programming, persistence, and memory management.
 
