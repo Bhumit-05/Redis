@@ -1,0 +1,5 @@
+LPUSH fruits apple
+LPUSH fruits banana
+SADD languages cpp
+HSET user name Piyush
+LPUSH fruits apple
